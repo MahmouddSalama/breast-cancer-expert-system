@@ -1,0 +1,14 @@
+post
+{
+    "answers": {
+        "lump_in_breast": "yes",
+        "family_history_breast_cancer": "no",
+        "age_over_50": "yes"
+    }
+}
+
+
+answers
+{
+    "prediction": "Prediction: Possible breast cancer"
+}
